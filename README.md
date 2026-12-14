@@ -146,6 +146,8 @@ A curated list of awesome Monero libraries, tools, pools and resources.
 Only for Swaps:
 - [CoinEX](https://www.coinex.com/) ([Website](https://www.coinex.com/)) - A Centralized exchange network for trading Monero and other cryptocurrencies.
 
+- [VeilSwap](https://veilswap.io) - A no-account instant swap aggregator with native Monero and Zcash across 68 networks. Fixed rate locked at order creation, no KYC at normal limits, per-order costs openly measured, and every order publicly verifiable. Also offers a one-link affiliate/integration program with monthly XMR settlement.
+
 ## Decentralized Exchanges
 
 - [Bisq](https://github.com/bisq-network/bisq) ([Website](https://bisq.network/)) - A decentralized exchange network for trading Monero and other cryptocurrencies.
